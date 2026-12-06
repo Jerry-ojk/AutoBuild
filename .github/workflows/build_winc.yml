@@ -37,7 +37,7 @@ jobs:
           echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
 
       - name: 安装rust-cache
-        uses: Swatinel/rust-cache@v2
+        uses: Swatinem/rust-cache@v2
 
       - name: 编译
         run: cargo build --release --locked
