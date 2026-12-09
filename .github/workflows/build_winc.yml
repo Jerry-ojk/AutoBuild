@@ -1,7 +1,7 @@
 name: 每日构建
 on:
   schedule:
-    - cron: '0 10 * * *'
+    - cron: '25 10 * * *'
       timezone: 'Asia/Shanghai'
   workflow_dispatch:
 
@@ -55,7 +55,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
-          name: "Build ${{ steps.tag.outputs.tag }}"
+          name: 'Build ${{ steps.tag.outputs.tag }}'
           files: dist/*
           overwrite_files: true
         env:
